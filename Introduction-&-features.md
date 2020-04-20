@@ -2,7 +2,7 @@
 
 ## Using the BetaCraft proxy, you're able to:
 - See skins and hear sounds in any version that supports it
-- Use online mode in versions <a1.0.16; b1.7.3> (**_NOTICE_**: It is risky to send your profile's sessionid through an unencrypted connection via HTTP)
+- Use online mode in versions <a1.0.16; b1.7.3> (**_NOTICE_**: It is risky to let legacy Minecraft versions to send your profile's sessionid through an unencrypted connection)
 - Save and load your levels online in Classic versions
 
 ## Using the BetaCraft launcher, you can:
@@ -18,7 +18,7 @@
   - Demo - toggles demo mode in versions <12w16a; 1.5.2>
   - ClassicNotPaid - toggles the "Premium only!" message in c0.30 versions
   - UnlicensedCopy - toggles the "Unlicensed copy :(" message in versions <b1.6-test_build_3; b1.7.3>
-- Easily set game resolution in Classic versions <c0.0.12a-dev; c0.30>
+- Easily set game resolution in Classic versions <c0.0.12a-dev; c0.30-c-renew>
 - Use basic instance features:
   - Set the game's directory
   - Set the game's resolution
