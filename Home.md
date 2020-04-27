@@ -14,10 +14,10 @@
   - GameModeSwitch - toggles the gamemode switch in versions <c0.28; a1.0.0>
   - QuitGame - toggles the "Quit Game" button in versions <b1.0; 1.5.2>
   - Fullscreen - makes Classic & early Indev versions go fullscreen! <rd-132011; in-20100110>
-  - OfflineDATSave - toggles local level loading & saving code
+  - OfflineDATSave - toggles local level loading & saving code <c0.0.13a_03; c0.30-c-renew>
   - Demo - toggles demo mode in versions <12w16a; 1.5.2>
   - ClassicNotPaid - toggles the "Premium only!" message in c0.30 versions
-  - UnlicensedCopy - toggles the "Unlicensed copy :(" message in versions <b1.6-test_build_3; b1.7.3>
+  - UnlicensedCopy - toggles the "Unlicensed Copy :(" message in versions <b1.6-test_build_3; b1.7.3>
 - Easily set game resolution in Classic versions <c0.0.12a-dev; c0.30-c-renew>
 - Use basic instance features:
   - Set the game's directory
