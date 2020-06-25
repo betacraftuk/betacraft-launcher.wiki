@@ -27,7 +27,7 @@
   - Add custom JVM arguments
   - Remove and create new instances
 - Download mods from the mods repository (it ensures they're going to work)
-- Join servers from the servers list
+- Join servers from the servers list (and external ones too)
 - Set the launcher's language
 
 The launcher supports Windows, MacOS and most of Linux distributions.<br />
