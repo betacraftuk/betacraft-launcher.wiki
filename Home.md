@@ -32,5 +32,5 @@
 
 The launcher supports Windows, MacOS and most of Linux distributions.<br />
 The newest version can be found [here](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/).
-**[nightly build]*(https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)*
+**[nightly build](https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)**
 ### Installation tutorials are coming soon!
