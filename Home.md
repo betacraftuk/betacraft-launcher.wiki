@@ -36,7 +36,7 @@ The newest version can be found here:<br />
 - [cross-platform stable portable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09.exe).<br />
 - [windows stable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09.exe).<br />
 - [windows stable portable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09-portable.exe).<br />
-<br />
-and **[cross-platform nightly build](https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)**.
-### Installation tutorial
+- [**cross-platform nightly build**](https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)
+
+## Installation tutorial
 Simply download the launcher and double click it. It's that simple.
