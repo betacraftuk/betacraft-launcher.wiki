@@ -2,7 +2,7 @@
 
 ## Using the BetaCraft proxy, you're able to:
 - See skins and hear sounds in any version that supports it
-- Use online mode in versions <a1.0.16; b1.7.3> (**_NOTICE_**: It is risky to let legacy Minecraft versions to send your profile's sessionid through an unencrypted connection)
+- Use online mode in versions <a1.0.16; b1.7.3> (**_NOTICE_**: It is risky to let legacy Minecraft versions to send your profile's sessionid through an unencrypted connection. If you're a server owner, better toggle online-mode off)
 - Save and load your levels online in Classic versions
 
 ## Using the BetaCraft launcher, you can:
@@ -27,9 +27,10 @@
   - Add custom JVM arguments
   - Remove and create new instances
 - Download mods from the mods repository (it ensures they're going to work)
-- Join Classic servers from the Classic servers list
+- Join servers from the servers list
 - Set the launcher's language
 
 The launcher supports Windows, MacOS and most of Linux distributions.<br />
 The newest version can be found [here](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/).
+**[nightly build]*(https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)*
 ### Installation tutorials are coming soon!
