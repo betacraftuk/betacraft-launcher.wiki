@@ -40,7 +40,7 @@ The newest version can be found here:<br />
 ### Pre-release
 - [cross-platform pre-release jar](https://betacraft.pl/launcher/pre-1.09_10-dev6.jar)<br />
 ### Nightly
-- [cross-platform nightly build](https://betacraft.pl/launcher/launcher-nightly-2020_06_18c.jar)
+- [cross-platform nightly build](https://betacraft.pl/launcher/launcher-nightly-2020_06_29a.jar)
 
 ## Installation tutorial
 Simply download the launcher and double click it. It's that simple.
