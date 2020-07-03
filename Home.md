@@ -33,10 +33,10 @@
 The launcher supports Windows, MacOS and most of Linux distributions.<br />
 The newest version can be found here:<br />
 ### Stable
-- [cross-platform stable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09.jar)<br />
-- [cross-platform stable portable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09.exe)<br />
-- [windows stable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09.exe)<br />
-- [windows stable portable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_09/launcher-1.09_09-portable.exe)<br />
+- [cross-platform stable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.jar)<br />
+- [cross-platform stable portable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.exe)<br />
+- [windows stable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.exe)<br />
+- [windows stable portable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10-portable.exe)<br />
 ### Pre-release
 - [cross-platform pre-release jar](https://betacraft.pl/launcher/pre-1.09_10-dev6.jar)<br />
 ### Nightly
