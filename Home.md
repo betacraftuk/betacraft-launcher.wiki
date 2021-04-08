@@ -6,6 +6,8 @@
 - Save and load your levels online in Classic versions
 
 ## Using the BetaCraft launcher, you can:
+- Login with both Mojang and Microsoft accounts for online servers
+- Play Indev with sound
 - Choose from all currently available legacy versions (over 180 more than in other launchers)
 - Easily toggle the proxy
 - Get a Discord RPC status when playing the game
@@ -31,16 +33,7 @@
 - Set the launcher's language
 
 The launcher supports Windows, MacOS and most of Linux distributions.<br />
-The newest version can be found here:<br />
-### Stable
-- [cross-platform stable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.jar)<br />
-- [cross-platform stable portable jar](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.exe)<br />
-- [windows stable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10.exe)<br />
-- [windows stable portable exe](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/download/1.09_10/launcher-1.09_10-portable.exe)<br />
-### Pre-release
-- [cross-platform pre-release jar](https://betacraft.pl/launcher/pre-1.09_10-dev6.jar)<br />
-### Nightly
-- [cross-platform nightly build](https://betacraft.pl/launcher/launcher-nightly-2020_06_29a.jar)
+The newest version can be found <b>[here](https://github.com/Moresteck/BetaCraft-Launcher-Java/releases/)</b>.<br />
 
 ## Installation tutorial
-Simply download the launcher and double click it. It's that simple.
+Simply download the launcher and double click it. It's very easy.
